@@ -1521,7 +1521,9 @@ static int run_upscaler(VkExec *ex, const Img *color, const Img *out, int via_dr
                            VK_FILTER_NEAREST);
         ok = 1;
     } else if (T.engine == VK_TMP_DLSS) {
-        if (dlss_feature(cb, w, h, out->w, out->h, uw, uh, hdr)) {
+        // the share of the game's screen when retargeted; without it, of the scene-shaped picture as before (#893:
+        // above 16:9 the screen target is wider than that picture, and a share of it is untested there)
+        if (dlss_feature(cb, w, h, big ? out->w : uw, big ? out->h : uh, uw, uh, hdr)) {
             NgxParam *p = NULL;
             if (NGX_OK(N.alloc_params(&p)) && p) {
                 NgxResourceVK rc = res_image(cview, color->image, color->format, w, h, VK_IMAGE_ASPECT_COLOR_BIT, 0);
