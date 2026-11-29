@@ -2096,23 +2096,23 @@ msgstr "双线性"
 
 msgctxt "UI_MENU_OV_UPSCALER"
 msgid "AI upscaling"
-msgstr ""
+msgstr "AI 超分辨率"
 
 msgctxt "UI_MENU_OV_FMT_UPSCALE"
 msgid "%s %ux%u -> %ux%u"
-msgstr ""
+msgstr "%s %ux%u -> %ux%u"
 
 msgctxt "UI_MENU_OV_FMT_3D_PCT"
 msgid "3D %.0f%%"
-msgstr ""
+msgstr "3D %.0f%%"
 
 msgctxt "UI_MENU_OV_DEFAULT"
 msgid "default"
-msgstr ""
+msgstr "默认"
 
 msgctxt "UI_MENU_OV_REQUESTED"
 msgid "requested"
-msgstr ""
+msgstr "请求"
 
 msgctxt "UI_LAUNCH_SUBTITLE"
 msgid "Static recompilation for PC"

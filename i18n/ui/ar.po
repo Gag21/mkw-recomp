@@ -2202,23 +2202,23 @@ msgstr "bilinear"
 
 msgctxt "UI_MENU_OV_UPSCALER"
 msgid "AI upscaling"
-msgstr ""
+msgstr "تكبير بالذكاء الاصطناعي"
 
 msgctxt "UI_MENU_OV_FMT_UPSCALE"
 msgid "%s %ux%u -> %ux%u"
-msgstr ""
+msgstr "%s %ux%u -> %ux%u"
 
 msgctxt "UI_MENU_OV_FMT_3D_PCT"
 msgid "3D %.0f%%"
-msgstr ""
+msgstr "3D %.0f%%"
 
 msgctxt "UI_MENU_OV_DEFAULT"
 msgid "default"
-msgstr ""
+msgstr "افتراضي"
 
 msgctxt "UI_MENU_OV_REQUESTED"
 msgid "requested"
-msgstr ""
+msgstr "مطلوب"
 
 msgctxt "UI_LAUNCH_SUBTITLE"
 msgid "Static recompilation for PC"

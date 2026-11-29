@@ -2233,23 +2233,23 @@ msgstr "bilineer"
 
 msgctxt "UI_MENU_OV_UPSCALER"
 msgid "AI upscaling"
-msgstr ""
+msgstr "Yapay zekâ ölçekleme"
 
 msgctxt "UI_MENU_OV_FMT_UPSCALE"
 msgid "%s %ux%u -> %ux%u"
-msgstr ""
+msgstr "%s %ux%u -> %ux%u"
 
 msgctxt "UI_MENU_OV_FMT_3D_PCT"
 msgid "3D %.0f%%"
-msgstr ""
+msgstr "3D %.0f%%"
 
 msgctxt "UI_MENU_OV_DEFAULT"
 msgid "default"
-msgstr ""
+msgstr "varsayılan"
 
 msgctxt "UI_MENU_OV_REQUESTED"
 msgid "requested"
-msgstr ""
+msgstr "istenen"
 
 msgctxt "UI_LAUNCH_SUBTITLE"
 msgid "Static recompilation for PC"

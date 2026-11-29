@@ -2248,23 +2248,23 @@ msgstr "bilineare"
 
 msgctxt "UI_MENU_OV_UPSCALER"
 msgid "AI upscaling"
-msgstr ""
+msgstr "Upscaling IA"
 
 msgctxt "UI_MENU_OV_FMT_UPSCALE"
 msgid "%s %ux%u -> %ux%u"
-msgstr ""
+msgstr "%s %ux%u -> %ux%u"
 
 msgctxt "UI_MENU_OV_FMT_3D_PCT"
 msgid "3D %.0f%%"
-msgstr ""
+msgstr "3D %.0f%%"
 
 msgctxt "UI_MENU_OV_DEFAULT"
 msgid "default"
-msgstr ""
+msgstr "predefinito"
 
 msgctxt "UI_MENU_OV_REQUESTED"
 msgid "requested"
-msgstr ""
+msgstr "richiesto"
 
 msgctxt "UI_LAUNCH_SUBTITLE"
 msgid "Static recompilation for PC"
